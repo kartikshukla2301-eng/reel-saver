@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Reel Saver</title>
+  <meta name="theme-color" content="#7c3aed" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <h1>🎬 Reel Saver</h1>
+    <p class="sub">Facebook ya Instagram reel ka link daalo, video download karo</p>
+
+    <div class="box">
+      <input id="url" type="url" inputmode="url" placeholder="Reel ka link yahan paste karo" autocomplete="off" />
+      <div class="row">
+        <button id="paste" class="ghost" type="button">📋 Paste</button>
+        <button id="go" type="button">Download option dikhao</button>
+      </div>
+    </div>
+
+    <p id="msg" class="msg" hidden></p>
+
+    <section id="result" class="card" hidden>
+      <img id="thumb" alt="" />
+      <p id="title"></p>
+      <div id="formats"></div>
+    </section>
+
+    <button id="install" class="ghost" hidden type="button">📲 App install karo</button>
+    <p class="note">Sirf public reels kaam karengi. Sirf apne personal use ke liye download karo.</p>
+  </main>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
